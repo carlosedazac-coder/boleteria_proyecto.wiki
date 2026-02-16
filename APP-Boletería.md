@@ -2,7 +2,7 @@
 | Nombre | Correo | Rol |
 | :--- | :--- | :--- |
 | Carlos Eduardo Daza Chacón | carlose-dazac@unilibre.edu.co | desarrollador |
-| Sara Magdalena Reyes xxxxx | saram-reyesx@unilibre.edu.co | desarrollador |
+| Sara Magdalena Reyes Fandiño | saram-reyesf@unilibre.edu.co | desarrollador |
 
 **Descripción:**
 
