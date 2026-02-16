@@ -1,1 +1,1 @@
-Welcome to the boleteria_proyecto wiki!
+# **Bienvenido a la wiki de la app de boletería**
