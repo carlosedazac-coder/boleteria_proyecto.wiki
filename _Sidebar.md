@@ -1,7 +1,7 @@
-Requerimientos:
+*Requerimientos:*
+* [Requerimientos](Requerimientos)
 
-
-Diseño:
+*Diseño:*
 
 [Diagrama de casos de uso](Diagrama-de-casos-de-uso)
 
