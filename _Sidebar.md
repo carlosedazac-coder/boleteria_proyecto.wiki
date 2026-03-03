@@ -1,4 +1,4 @@
-**Requerimientos:*
+**Requerimientos:**
 
 * [Requerimientos](Requerimientos)
 
