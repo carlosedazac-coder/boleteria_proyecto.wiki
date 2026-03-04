@@ -6,3 +6,5 @@
 | [HU004](HU004) | Consultar mis compras | m | Media | @carlosedazac-coder, @SaraReyes132 |
 | [HU005](HU005) | Listar eventos disponibles | s | Media | @carlosedazac-coder, @SaraReyes132 |
 | [HU006](HU006) | Iniciar sesión | s | Alta | @carlosedazac-coder, @SaraReyes132 |
+
+PU= Talla de camisetas
