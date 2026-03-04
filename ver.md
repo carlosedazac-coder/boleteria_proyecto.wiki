@@ -1,8 +1,7 @@
-| Campo | Detalle |
-|--------|---------|
-| Identificador | HU001 |
-| Nombre | Crear evento |
-| Descripción | Como usuario quiero crear un nuevo evento registrando nombre, fecha, hora, lugar, patrocinador y configuración de zonas para poder gestionarlo en el sistema. |
-| Criterios de aceptación | * El campo Nombre no debe estar vacío.<br>* El campo Fecha no debe estar vacío (año-mes-dia).<br>* El campo Hora no debe estar vacío.<br>* El campo Lugar no debe estar vacío.<br>* El campo Patrocinador no debe estar vacío.<br>* El sistema debe asignar automáticamente 200 boletas Zona A, 100 Zona B y 50 Zona C.<br>* El evento debe guardarse correctamente.<br>* Debe aparecer en la cartelera luego de crearlo. |
-| Mockups | <img width="1082" height="835" alt="Captura de pantalla 2026-02-16 191039" src="https://github.com/user-attachments/assets/a1339dac-b219-453a-a9d5-237ecc5fc9a8" /> |
-| Autor | @Alison |
+| Código | Nombre | Descripción | Responsable |
+|--------|--------|------------|-------------|
+| [HU001](HU001) | Crear evento | Como usuario deseo crear un evento registrando nombre, fecha, hora, lugar, patrocinador y configuración de zonas para gestionarlo en el sistema. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
+| [HU002](HU002)| Reservar boletas | Como usuario deseo reservar boletas seleccionando evento, zonas, cantidad y método de pago para asegurar mi entrada al evento. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
+| [HU003](HU003) | Reportar pago | Como usuario deseo reportar el pago ingresando mi identificación y comprobante para confirmar mi compra reservada. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
+| [HU004](HU004) | Consultar mis compras | Como usuario deseo visualizar mis compras realizadas para conocer el estado de mis reservas y pagos. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
+| [HU005](HU005) | Ver cartelera de eventos | Como usuario deseo visualizar la lista de eventos disponibles con fecha y disponibilidad por zona para decidir qué evento reservar. Esta HU es necesaria pues hace parte de las funcionalidades más importantes del sistema. | @Alison @Sara |
