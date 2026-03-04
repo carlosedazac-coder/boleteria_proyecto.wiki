@@ -1,4 +1,3 @@
-**Requerimientos:**
 | Código | Descripción | Rol | Usuario funcional |
 |--------|-------------|-----|-------------------|
 | RQ-01 | Como usuario quiero crear un evento con hora, nombre evento, fecha, lugar y patrocinador del evento, número de boletas y número de boletas por cada una de las 3 ubicaciones: Zona A: 200, Zona B: 100, Zona C: 50. | @carlosedazac-coder, @SaraReyes132 | Usuario |
