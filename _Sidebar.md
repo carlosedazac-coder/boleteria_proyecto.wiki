@@ -1,5 +1,3 @@
-* [Home](Home)
-
 **Requerimientos:**
 
 * [Requerimientos](Requerimientos)
