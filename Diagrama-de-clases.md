@@ -2,4 +2,4 @@
 ---
 para poder visulizarlo mejor, haz click aqui---> https://www.canva.com/design/DAGzME1iPdE/dSio3HptaejbA-UxF0qgCA/edit?utm_content=DAGzME1iPdE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
-<img width="70%" alt="Diagrama de clases - app boleteria" src="https://github.com/user-attachments/assets/a761bc19-1e46-445b-af0b-1ee0ea0455d3" />
+<img width="1000%" alt="Diagrama de clases - app boleteria" src="https://github.com/user-attachments/assets/a761bc19-1e46-445b-af0b-1ee0ea0455d3" />
